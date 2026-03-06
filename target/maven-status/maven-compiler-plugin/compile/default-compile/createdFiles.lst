@@ -1,0 +1,7 @@
+com\demo\beam\App.class
+com\demo\beam\model\Event.class
+com\demo\beam\transforms\RevenueCalculationTransform.class
+com\demo\beam\transforms\ValidationTransform.class
+com\demo\beam\transforms\ParseEventFn.class
+com\demo\beam\pipeline\StreamingLogPipeline.class
+com\demo\beam\transforms\TopProductTransform.class

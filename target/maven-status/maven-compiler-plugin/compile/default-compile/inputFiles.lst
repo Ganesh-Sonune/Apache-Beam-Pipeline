@@ -1,0 +1,7 @@
+C:\Users\ganus\OneDrive\Desktop\beam-streaming-demo\src\main\java\com\demo\beam\App.java
+C:\Users\ganus\OneDrive\Desktop\beam-streaming-demo\src\main\java\com\demo\beam\model\Event.java
+C:\Users\ganus\OneDrive\Desktop\beam-streaming-demo\src\main\java\com\demo\beam\pipeline\StreamingLogPipeline.java
+C:\Users\ganus\OneDrive\Desktop\beam-streaming-demo\src\main\java\com\demo\beam\transforms\ParseEventFn.java
+C:\Users\ganus\OneDrive\Desktop\beam-streaming-demo\src\main\java\com\demo\beam\transforms\RevenueCalculationTransform.java
+C:\Users\ganus\OneDrive\Desktop\beam-streaming-demo\src\main\java\com\demo\beam\transforms\TopProductTransform.java
+C:\Users\ganus\OneDrive\Desktop\beam-streaming-demo\src\main\java\com\demo\beam\transforms\ValidationTransform.java
